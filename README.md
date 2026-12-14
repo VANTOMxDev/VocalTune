@@ -1,6 +1,6 @@
 <!--
   VocalTune Studio
-  Repository: https://github.com/vantom-404/VocalTune
+  Repository: https://github.com/VANTOMxDev/VocalTune
 -->
 
 <div align="center">
@@ -17,16 +17,16 @@
   </p>
 
   <p>
-    <a href="https://github.com/vantom-404/VocalTune/releases">
-      <img src="https://img.shields.io/github/v/release/vantom-404/VocalTune?style=for-the-badge&logo=github&label=Release" alt="Latest release" />
+    <a href="https://github.com/VANTOMxDev/VocalTune/releases">
+      <img src="https://img.shields.io/github/v/release/VANTOMxDev/VocalTune?style=for-the-badge&logo=github&label=Release" alt="Latest release" />
     </a>
-    <a href="https://github.com/vantom-404/VocalTune">
-      <img src="https://img.shields.io/github/stars/vantom-404/VocalTune?style=for-the-badge&logo=github&color=yellow" alt="GitHub stars" />
+    <a href="https://github.com/VANTOMxDev/VocalTune">
+      <img src="https://img.shields.io/github/stars/VANTOMxDev/VocalTune?style=for-the-badge&logo=github&color=yellow" alt="GitHub stars" />
     </a>
-    <a href="https://github.com/vantom-404/VocalTune/issues">
-      <img src="https://img.shields.io/github/issues/vantom-404/VocalTune?style=for-the-badge" alt="Open issues" />
+    <a href="https://github.com/VANTOMxDev/VocalTune/issues">
+      <img src="https://img.shields.io/github/issues/VANTOMxDev/VocalTune?style=for-the-badge" alt="Open issues" />
     </a>
-    <a href="https://github.com/vantom-404/VocalTune/blob/main/README.md">
+    <a href="https://github.com/VANTOMxDev/VocalTune/blob/main/README.md">
       <img src="https://img.shields.io/badge/docs-README-7C3AED?style=for-the-badge" alt="Documentation" />
     </a>
   </p>
@@ -182,7 +182,7 @@ The Gradle wrapper downloads the configured Gradle distribution automatically. A
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/vantom-404/VocalTune.git
+git clone https://github.com/VANTOMxDev/VocalTune.git
 cd VocalTune
 ```
 
@@ -402,9 +402,9 @@ For audio-related changes, include the device model, Android version, audio rout
 
 ## 🐛 Issues and support
 
-- [Report a bug](https://github.com/vantom-404/VocalTune/issues/new)
-- [Browse existing issues](https://github.com/vantom-404/VocalTune/issues)
-- [View the source repository](https://github.com/vantom-404/VocalTune)
+- [Report a bug](https://github.com/VANTOMxDev/VocalTune/issues/new)
+- [Browse existing issues](https://github.com/VANTOMxDev/VocalTune/issues)
+- [View the source repository](https://github.com/VANTOMxDev/VocalTune)
 
 Please avoid attaching private recordings or sensitive audio unless you have checked that you are comfortable sharing them publicly.
 
@@ -420,7 +420,7 @@ VocalTune Studio builds on the Android platform and AndroidX ecosystem, includin
 
 <div align="center">
 
-  <strong>Made with 🎙️ and ❤️ by <a href="https://github.com/vantom-404">vantom-404</a></strong>
+  <strong>Made with 🎙️ and ❤️ by <a href="https://github.com/VANTOMxDev">VANTOMxDev</a></strong>
 
   <br />
 
